@@ -143,7 +143,7 @@ http://192.168.10.63:5999/udp/239.49.1.105:8000?fcc=180.100.72.185:15970
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" group-title="4K专区",贵州卫视4K(HLG)
 http://192.168.10.63:5999/udp/239.49.1.106:8000?fcc=180.100.72.185:15970
 
-#EXTINF:-1 tvg-id="江苏IPTV" tvg-name="江苏IPTV" tvg-logo="https://live.fanmingming.com/tv/江苏IPTV.png" group-title="4K专区",江苏IPTV4K(HLG)
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="4K专区",江苏IPTV4K(Vivid)
 http://192.168.10.63:5999/udp/239.49.8.38:8000?fcc=180.100.72.185:15970
 
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://live.fanmingming.com/tv/CGTN俄语.png" group-title="国际频道",CGTN俄语HD
